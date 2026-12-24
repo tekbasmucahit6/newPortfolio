@@ -175,15 +175,23 @@ export default function Header({ lang, onToggleLang, onNavigate }: HeaderProps) 
             ))}
           </nav>
 
-          <div className="flex items-center justify-between text-xs font-mono-tech text-[#9A968E] pt-6 border-t border-[#F4F1EA]/10">
-            <span>{PROFILE.city}</span>
-            <div className="flex gap-4">
-              <a href={PROFILE.socials.github} target="_blank" rel="noopener noreferrer">
-                GITHUB
-              </a>
-              <a href={PROFILE.socials.linkedin} target="_blank" rel="noopener noreferrer">
-                LINKEDIN
-              </a>
+          <div className="space-y-3 pt-6 border-t border-[#F4F1EA]/10 text-xs font-mono-tech text-[#9A968E]">
+            <a
+              href={`mailto:${PROFILE.email}`}
+              className="block text-[#F4F1EA] hover:text-[#D97742] transition-colors"
+            >
+              {PROFILE.email}
+            </a>
+            <div className="flex items-center justify-between">
+              <span>{PROFILE.city}</span>
+              <div className="flex gap-4">
+                <a href={PROFILE.socials.github} target="_blank" rel="noopener noreferrer">
+                  GITHUB
+                </a>
+                <a href={PROFILE.socials.linkedin} target="_blank" rel="noopener noreferrer">
+                  LINKEDIN
+                </a>
+              </div>
             </div>
           </div>
         </div>

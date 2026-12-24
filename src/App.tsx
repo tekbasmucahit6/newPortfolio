@@ -233,6 +233,12 @@ export default function App() {
                 >
                   INSTAGRAM
                 </a>
+                <a
+                  href={`mailto:${PROFILE.email}`}
+                  className="hover:text-[#D97742] transition-colors hidden sm:inline"
+                >
+                  {PROFILE.email}
+                </a>
               </div>
               <span className="hidden sm:inline">{t.hero.hint}</span>
             </div>

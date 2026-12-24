@@ -40,7 +40,7 @@ export const PROFILE = {
   name: "Mücahit Tekbaş",
   wordmark: "MÜCAHİT TEKBAŞ",
   domain: "mucahittekbas.com.tr",
-  email: "iletisim@mucahittekbas.com.tr",
+  email: "tekbasmucahit6@gmail.com",
   coordinates: "39.9334° N, 32.8597° E",
   city: "ANKARA, TR",
   githubUsername: "tekbasmucahit6",
